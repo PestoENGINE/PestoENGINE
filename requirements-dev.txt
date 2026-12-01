@@ -22,7 +22,7 @@ charset-normalizer==3.4.9
     # via requests
 click==8.4.2
     # via uvicorn
-fakeredis[lua]==2.40.0
+fakeredis[lua]==2.41.0
     # via -r requirements-dev.in
 fastapi==0.165.0
     # via -r requirements.in
@@ -39,7 +39,7 @@ httpcore2==2.16.2
     # via httpx2
 httptools==0.8.0
     # via uvicorn
-httpx==0.28.1
+httpx==0.29.0
     # via -r requirements.in
 httpx2==2.16.2
     # via -r requirements-dev.in
@@ -126,7 +126,7 @@ python-dotenv==1.2.2
     #   uvicorn
 pyyaml==6.0.3
     # via uvicorn
-redis==8.1.0
+redis==8.2.0
     # via
     #   -r requirements.in
     #   fakeredis
@@ -160,7 +160,7 @@ typing-inspection==0.4.4
     #   pydantic-settings
 urllib3==2.7.0
     # via requests
-uvicorn[standard]==0.54.0
+uvicorn[standard]==0.55.0
     # via -r requirements.in
 uvloop==0.22.1
     # via uvicorn
