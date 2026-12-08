@@ -1,9 +1,9 @@
-fastapi>=0.165.0
-uvicorn[standard]>=0.54.0
+fastapi>=0.165.2
+uvicorn[standard]>=0.55.0
 pydantic>=2.14.4
-pydantic-settings>=2.16.3
-httpx>=0.28
-redis>=5
+pydantic-settings>=2.16.4
+httpx>=0.29.0
+redis>=8.2.0
 opentelemetry-sdk>=1.25
 opentelemetry-instrumentation-fastapi>=0.46b0
 opentelemetry-instrumentation-logging>=0.46b0
