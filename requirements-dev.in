@@ -1,5 +1,5 @@
 -r requirements.in
 pytest>=9.2.0
-httpx2>=2.16.2
-fakeredis[lua]>=2.40.0
+httpx2>=2.18.0
+fakeredis[lua]>=2.41.0
 ruff>=0.17.6
