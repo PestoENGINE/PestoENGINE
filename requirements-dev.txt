@@ -24,7 +24,7 @@ click==8.4.2
     # via uvicorn
 fakeredis[lua]==2.41.0
     # via -r requirements-dev.in
-fastapi==0.165.2
+fastapi==0.168.3
     # via -r requirements.in
 googleapis-common-protos==1.75.0
     # via opentelemetry-exporter-otlp-proto-http
@@ -35,13 +35,13 @@ h11==0.16.0
     #   uvicorn
 httpcore==1.0.9
     # via httpx
-httpcore2==2.18.0
+httpcore2==2.18.1
     # via httpx2
 httptools==0.8.0
     # via uvicorn
 httpx==0.29.0
     # via -r requirements.in
-httpx2==2.18.0
+httpx2==2.18.1
     # via -r requirements-dev.in
 idna==3.18
     # via
@@ -126,13 +126,13 @@ python-dotenv==1.2.2
     #   uvicorn
 pyyaml==6.0.3
     # via uvicorn
-redis==8.2.0
+redis==8.2.1
     # via
     #   -r requirements.in
     #   fakeredis
 requests==2.34.2
     # via opentelemetry-exporter-otlp-proto-http
-ruff==0.17.6
+ruff==0.17.8
     # via -r requirements-dev.in
 sortedcontainers==2.4.0
     # via fakeredis
@@ -160,7 +160,7 @@ typing-inspection==0.4.4
     #   pydantic-settings
 urllib3==2.7.0
     # via requests
-uvicorn[standard]==0.55.0
+uvicorn[standard]==0.58.0
     # via -r requirements.in
 uvloop==0.22.1
     # via uvicorn
